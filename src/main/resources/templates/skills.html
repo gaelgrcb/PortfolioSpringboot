@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Habilidades</h1>
+    <p th:if="${skills.isEmpty()}">No hay datos</p>
+    <ul th:if="${!skills.isEmpty()}">
+        <li th:each="skills: ${skills}" th:text="${skills.name}"></li>
+    </ul>
+    <form th:action="@{/skills/new}" method="get">
+    <button type="submit">Agregar una Habilidad</button>
+    </form>
+</body>
+</html>

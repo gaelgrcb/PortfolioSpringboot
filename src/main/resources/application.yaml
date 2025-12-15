@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: portfolio-springnboot
+  output:
+    ansi:
+      enabled: ALWAYS
+
+logging:
+  level:
+    root: INFO                 # Muestra info general
+    org.springframework: WARN  # Oculta el ruido de Spring
+    com.portfolio: DEBUG       # Muestra TODO lo de tu código
